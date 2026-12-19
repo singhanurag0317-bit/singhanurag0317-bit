@@ -4,7 +4,7 @@ I’m a B.Tech Computer Science student at GLA University. I build web apps with
 
 ## Selected projects
 
-- **[Hostel Manager](https://github.com/singhanurag0317-bit/Hostel-Manager)** · I built a browser-local prototype for student enrolment, room and bed assignments, complaints and notices. [Live demo](https://hostel-manager-chi.vercel.app/)
+- **[Hostel Manager](https://github.com/singhanurag0317-bit/Hostel-Manager)** · I built the original student and admin workflows for room and bed assignments, complaints and notices. The hosted version uses Next.js and Turso for persistent storage, with invite-only access and test data. [Live app](https://hostel-manager-chi.vercel.app/)
 - **[NoctraTech](https://github.com/singhanurag0317-bit/noctratech-web)** · I built the NoctraTech website and its enquiry flow. The code link is my personal fork. [Working Netlify preview](https://sweet-cascaron-2d6d49.netlify.app/)
 - **[AethrCite](https://github.com/singhanurag0317-bit/AethrCite)** · I built the frontend and helped with the backend on this team-built keyword coverage demo. It is not a plagiarism detector.
 
