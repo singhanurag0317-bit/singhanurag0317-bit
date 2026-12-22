@@ -1,51 +1,41 @@
-# Hi, I’m Anurag Singh
+# Anurag Singh
 
-**Full-stack developer · B.Tech Computer Science, GLA University · Class of 2028**
+**Full-stack developer · B.Tech Computer Science at GLA University, 2028 · Agra, India**
 
-[LinkedIn](https://www.linkedin.com/in/anurag-singh-121733238/) · [Portfolio](https://portfolio-i5bp.vercel.app/) · [LeetCode](https://leetcode.com/u/Anurag151206/)
+[Portfolio](https://portfolio-i5bp.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/anurag-singh-121733238/) · [LeetCode](https://leetcode.com/u/Anurag151206/) · [Email](mailto:singhanurag0317@gmail.com)
 
-I’m based in Agra, India. My strongest area is frontend development, and I’m learning more about the backend through two projects I’m building. In MailPulse, I’m working on how to spot important emails across different inboxes. In DevConnect, I’m exploring how to match developers with teams they have time to join.
+I build web applications with React, TypeScript and Node.js. I like making the reasoning behind a result visible, whether it’s the skills that matched you to a team or the phrase that flagged an interview invitation.
 
-One thing I want from both apps is a clear answer to “Why am I seeing this?” That means showing the words that flagged an email or the skills behind a project recommendation.
+I’m looking for a **paid software engineering internship during my sixth semester or summer 2027** in full-stack or frontend development.
 
-I’m looking for a **paid software engineering internship during my sixth semester or summer 2027**, especially in full-stack or frontend development.
+## Selected projects
 
-## What I’m building
+### [DevConnect](https://github.com/singhanurag0317-bit/DevConnect) · Finding teammates
 
-### [MailPulse](https://github.com/singhanurag0317-bit/mailpulse) — Keeping track of hiring emails
+Change your skills, preferred role or weekly availability and see why a project moves up the list. When two applicants compete for the last spot, a single MongoDB update checks capacity and accepts just one request.
 
-An assessment invite can get buried under job alerts, especially when you use more than one Gmail account. MailPulse brings those inboxes together and highlights messages that may need a response.
+[Try the matching demo](https://devconnect-1y5l.onrender.com/projects/demo) · [How scoring works](https://github.com/singhanurag0317-bit/DevConnect/blob/main/docs/MATCHING.md) · [See the concurrent approval test](https://github.com/singhanurag0317-bit/DevConnect/blob/main/tests/projects.test.js#L82-L89)
 
-The part I find most interesting is how it handles misleading emails. A delivery failure can quote the original application, so a simple keyword search might count a bounced email as a successful submission. MailPulse checks for delivery failures first and shows the phrase behind each suggestion. You review the original email before updating your application tracker.
+### [MailPulse](https://github.com/singhanurag0317-bit/mailpulse) · Tracking job applications across Gmail accounts
 
-**Built with** TypeScript, Next.js, the Gmail API and Supabase Postgres
+A bounced email can quote the original application. MailPulse checks for delivery failures first, highlights the phrase behind each suggestion and lets you confirm the status before it changes.
 
-[See the sample inbox](https://github.com/singhanurag0317-bit/mailpulse/blob/main/docs/next-steps.webp) · [Explore the shared scoring logic](https://github.com/singhanurag0317-bit/mailpulse/tree/main/packages/shared)
+[Explore the sample inbox](https://mailpulse-omega.vercel.app/demo) · [Read the shared rules](https://github.com/singhanurag0317-bit/mailpulse/tree/main/packages/shared)
 
-### [DevConnect](https://github.com/singhanurag0317-bit/DevConnect) — Finding teammates for a project
+### [Hostel Manager](https://github.com/singhanurag0317-bit/Hostel-Manager) · Room assignments and maintenance requests
 
-Knowing React might make you a good fit for a project, but it doesn’t tell you whether the team needs a frontend developer or whether you have enough time to join. DevConnect ranks projects using skills, preferred role and weekly availability. Each match includes a breakdown so you can decide whether to reach out.
+Administrators assign beds and respond to complaints. The server checks which records each student can access, and a database constraint prevents double bookings.
 
-Behind the scenes, the tricky part is handling the last open spot. When a project owner approves a request, MongoDB checks ownership, request status and remaining capacity in a single update. If two approvals arrive together, only one can claim the last spot.
-
-**Built with** Node.js, Express, EJS and MongoDB
-
-[See the matching board](https://github.com/singhanurag0317-bit/DevConnect/blob/main/docs/matching-preview.webp) · [Read how the score works](https://github.com/singhanurag0317-bit/DevConnect/blob/main/docs/MATCHING.md)
+[Follow a room assignment](https://portfolio-i5bp.vercel.app/work/hostel-manager#walkthrough) · [Architecture and setup](https://github.com/singhanurag0317-bit/Hostel-Manager/tree/main/PROJECT/hosted-release)
 
 ## Open source
 
-During **GirlScript Summer of Code 2026**, I contributed to projects ranging from e-commerce to fitness and legal research. Here are three merged pull requests that show different sides of my work.
+**GirlScript Summer of Code 2026** · Three merged pull requests
 
-| Pull request | What I changed |
-| --- | --- |
-| [Cara #5762](https://github.com/janavipandole/Cara/pull/5762) | Fixed a bug that let customers cancel orders after shipping. I updated the API and order history page, then added regression tests for both. |
-| [SpectraX #592](https://github.com/Somil450/spectrax_1/pull/592) | Built an SVG dial that displays joint angles in real time during a workout. |
-| [NyayaVanni #582](https://github.com/choudharyms/NyayaVanni/pull/582) | Added PNG export for a legal knowledge graph and kept the zoom controls and minimap out of the downloaded image. |
+- [Cara #5762](https://github.com/janavipandole/Cara/pull/5762) — Blocked cancellations after shipping in the API and order history page, with regression tests for both.
+- [NyayaVanni #582](https://github.com/choudharyms/NyayaVanni/pull/582) — Added PNG export for legal knowledge graphs without the zoom controls or minimap.
+- [SpectraX #592](https://github.com/Somil450/spectrax_1/pull/592) — Built an SVG dial that shows joint angles in real time during exercise.
 
-## What I’m learning
+## NoctraTech
 
-I use **Java** for data structures and algorithms, and **JavaScript and TypeScript** for most of my web work. I build interfaces with React and CSS.
-
-Right now I’m getting deeper into backend development. I’m learning how to keep data consistent when requests arrive at the same time, how to recover from missed updates, and how to write tests that reproduce those failures.
-
-If you’re working on developer tools, email workflows or open-source web apps, I’d love to hear what you’re building. [Connect with me on LinkedIn](https://www.linkedin.com/in/anurag-singh-121733238/).
+I founded [NoctraTech](https://www.noctratech.me/) and built its [Next.js website](https://github.com/singhanurag0317-bit/noctratech-web), including the service pages and enquiry form.
